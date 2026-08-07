@@ -1,4 +1,4 @@
-import profile1 from "../assets/images/profile1.jpeg";
+import profileImage from "../assets/images/profile.jpeg";
 import {profile} from "../data/profile";
 
 function Hero() {
@@ -48,7 +48,7 @@ function Hero() {
         {/* Right Side */}
         <div className="flex justify-center">
           <img
-            src={profile1}
+            src={profileImage}
             alt="Utkarsh Sharma"
             className="w-80 h-80 rounded-full object-cover border-4 border-blue-500 shadow-xl transition-transform duration-300 hover:scale-105"
           />

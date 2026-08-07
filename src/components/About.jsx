@@ -1,4 +1,4 @@
-import profile1 from "../assets/images/profile1.jpeg";
+import profileImage from "../assets/images/profile.jpeg";
 import {about} from "../data/about";
 import { FaCheckCircle } from "react-icons/fa";
 function About() {
@@ -10,7 +10,7 @@ function About() {
             <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
                 <div className="flex justify-center">
                     <img
-                        src={profile1}
+                        src={profileImage}
                         alt="Utkarsh Sharma"
                         className=" w-80 h-80 object-cover rounded-2xl shadow-2xl transition-transform duration-300 hover:scale-105"
                     />
