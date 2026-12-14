@@ -1,3 +1,4 @@
+import formBuilderImage from "../assets/images/Form-builder.png";
 export const projects = [
     {
         id: 1,
@@ -5,7 +6,7 @@ export const projects = [
         description:
         "A full-stack web app for creating, sharing and managing multi-step forms without writing code.",
         technologies: ["React", "TypeScript", "Material UI", "Vite", "Node.js", "Express", "Zod", "PostgreSQL", "Prisma ORM", "Scrypt Password Hashing", "HTTP-only session cookies", "Rate Limiting", "Render", "GitHub"],
-        image: "",
+        image: "formBuilderImage",
         github: "https://github.com/DeveloperUV/Form-Builder",
         live: "https://form-builder-5psb.onrender.com",
     },
