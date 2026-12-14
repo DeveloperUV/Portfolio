@@ -1,4 +1,5 @@
 import formBuilderImage from "../assets/images/Form-builder.png";
+import portfolioImage from "../assets/images/portfolio.png";
 export const projects = [
     {
         id: 1,
@@ -16,10 +17,10 @@ export const projects = [
     title: "Project Two",
     description:
       "This is another placeholder project. You can update it whenever you complete a new project.",
-    technologies: ["Python", "MySQL"],
-    image: "https://placehold.co/600x400?text=Project+2",
-    github: "#",
-    live: "#",
+    technologies: ["React", "JavaScript", "TailwindCSS", "Vercel", "Github",],
+    image: portfolioImage,
+    github: "https://github.com/DeveloperUV/Portfolio",
+    live: "https://portfolio-utkarsh-d50c.vercel.app",
   },
   {
     id: 3,
