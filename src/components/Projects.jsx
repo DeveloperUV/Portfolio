@@ -1,7 +1,6 @@
 import SectionTitle from "./SectionTitle";
 import { projects } from "../data/project";
 import ProjectCard from "./ProjectCard";
-import FormBuilder from "../assets/images/Form-builder.png"
 function Projects() {
     return (
         <section
