@@ -24,12 +24,12 @@ export const projects = [
   },
   {
     id: 3,
-    title: "Project Three",
+    title: "Taskflow",
     description:
-      "Showcase your best work here. Add screenshots, GitHub links and live demos.",
-    technologies: ["JavaScript", "React"],
+      "TaskFlow is a responsive task management dashboard that helps users organize, prioritize, track, and manage daily tasks. It features task creation, editing, deletion, search, filtering, progress tracking, and LocalStorage persistence.",
+    technologies: ["Vanilla JavaScript", "HTML5", "CSS3", "Browser LocalStorage", "Git", "GitHub"],
     image: "https://placehold.co/600x400?text=Project+3",
-    github: "#",
-    live: "#",
+    github: "https://github.com/DeveloperUV/taskflow",
+    live: "https://developeruv.github.io/taskflow/",
   },
 ]
