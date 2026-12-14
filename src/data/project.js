@@ -1,13 +1,13 @@
 export const projects = [
     {
         id: 1,
-        title: "Project One",
+        title: "Low Code Form Builder",
         description:
-        "A brief description of your project will appear here. Replace this with your actual project details later.",
-        technologies: ["React", "Tailwind CSS"],
+        "A full-stack web app for creating, sharing and managing multi-step forms without writing code.",
+        technologies: ["React", "TypeScript", "Material UI", "Vite", "Node.js", "Express", "Zod", "PostgreSQL", "Prisma ORM", "Scrypt Password Hashing", "HTTP-only session cookies", "Rate Limiting", "Render", "GitHub"],
         image: "https://placehold.co/600x400?text=Project+1",
-        github: "#",
-        live: "#",
+        github: "https://github.com/DeveloperUV/Form-Builder",
+        live: "https://form-builder-5psb.onrender.com",
     },
 
     {
