@@ -5,7 +5,7 @@ export const projects = [
         description:
         "A full-stack web app for creating, sharing and managing multi-step forms without writing code.",
         technologies: ["React", "TypeScript", "Material UI", "Vite", "Node.js", "Express", "Zod", "PostgreSQL", "Prisma ORM", "Scrypt Password Hashing", "HTTP-only session cookies", "Rate Limiting", "Render", "GitHub"],
-        image: "../assets/images/form-builder.png",
+        image: "../assets/images/Form-builder.png",
         github: "https://github.com/DeveloperUV/Form-Builder",
         live: "https://form-builder-5psb.onrender.com",
     },
