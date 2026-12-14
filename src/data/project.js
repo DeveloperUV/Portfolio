@@ -14,9 +14,9 @@ export const projects = [
 
     {
     id: 2,
-    title: "Project Two",
+    title: "Portfolio",
     description:
-      "This is another placeholder project. You can update it whenever you complete a new project.",
+      "A modern, responsive personal portfolio website showcasing my skills, projects, and experience as a Web Developer and Data Analyst. Built with React, Tailwind CSS, and Vite, it features a clean interface, interactive components, and links to my projects and professional profiles.",
     technologies: ["React", "JavaScript", "TailwindCSS", "Vercel", "Github",],
     image: portfolioImage,
     github: "https://github.com/DeveloperUV/Portfolio",
